@@ -1,0 +1,4 @@
+# built binary (go build)
+/tatrix
+
+.DS_Store
