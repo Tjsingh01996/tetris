@@ -1,4 +1,4 @@
-module tatrix
+module github.com/Tjsingh01996/tetris
 
 go 1.27.0
 

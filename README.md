@@ -30,9 +30,15 @@ ends when the blocks stack up to the top of the board.
 ## Run it
 
 ```sh
-git clone <this repository's URL>
-cd <the cloned folder>
+git clone https://github.com/Tjsingh01996/tetris.git
+cd tetris
 go run .
+```
+
+Or install it and run `tetris` from anywhere:
+
+```sh
+go install github.com/Tjsingh01996/tetris@latest
 ```
 
 The board is sized to fit the terminal window when the game starts, so make
